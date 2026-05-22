@@ -1,0 +1,44 @@
+# Local workspace state
+memory/
+MEMORY.md
+USER.md
+TOOLS.md
+IDENTITY.md
+SOUL.md
+HEARTBEAT.md
+BOOTSTRAP.md
+AGENTS.md
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+secrets/
+private/
+
+# Temporary and generated files
+tmp/
+temp/
+临时/
+reports/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.pdf
+*.docx
+*.pptx
+
+# Python / Node / editor state
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
