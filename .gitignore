@@ -1,13 +1,13 @@
 # Local workspace state
 memory/
 MEMORY.md
-USER.md
-TOOLS.md
-IDENTITY.md
-SOUL.md
-HEARTBEAT.md
-BOOTSTRAP.md
-AGENTS.md
+USER.local.md
+TOOLS.local.md
+IDENTITY.local.md
+SOUL.local.md
+HEARTBEAT.local.md
+BOOTSTRAP.local.md
+AGENTS.local.md
 
 # Secrets and local config
 .env

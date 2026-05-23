@@ -8,7 +8,7 @@ KnowieClaw treats an AI workspace as a set of small, composable skills instead o
 - Use a shared schema for handoff between literature skills.
 - Separate retrieval, import, parsing, comparison, and final writing.
 - Keep reviewer skills separate from executor skills.
-- Keep local memory, private identity files, and credentials out of the public repository.
+- Keep public-safe workspace runtime files versioned, while keeping local memory, private overrides, and credentials out of the public repository.
 
 ## Skill Groups
 
