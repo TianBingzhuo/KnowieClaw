@@ -77,13 +77,13 @@ The skills are intentionally text-first: most of the value is in task framing, w
 
 For the complete literature-review flow, start from `docs/literature-review-workflow.md`.
 
-## Safety
+## Local State And Credentials
 
-This repository keeps the public-safe OpenClaw runtime files and skills. It intentionally excludes local memories, temporary build products, generated reports, credentials, API keys, raw sessions, and third-party installed tool packages.
+The workspace definitions and skills are reusable; machine-specific state is not. Local memories, raw sessions, generated outputs, and installed tool packages should stay in the local OpenClaw workspace rather than being committed with the template.
 
-If you add OCR, cloud API, or external-service integrations later, keep credentials in environment variables or local `.env` files that are ignored by Git.
+Credentials for OCR, cloud APIs, or other services belong in environment variables or an ignored local `.env` file. The checked-in examples use placeholders only.
 
-See `docs/openclaw-workspace.md` for the workspace file map and what should stay private.
+See `docs/openclaw-workspace.md` for the role of each workspace file and the recommended local/private split.
 
 ## License
 

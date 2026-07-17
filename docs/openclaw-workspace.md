@@ -17,8 +17,8 @@ Useful references:
 | `AGENTS.md` | Operating instructions, memory rules, workflow routing, and workspace-level boundaries. |
 | `SOUL.md` | Persona, tone, default stance, and behavioral style. |
 | `IDENTITY.md` | Agent name, identity, and communication style. |
-| `USER.md` | Public-safe user profile template. Do not add private personal details before publishing. |
-| `TOOLS.md` | Public-safe local tooling note template. Keep real hostnames, device names, accounts, and endpoints private. |
+| `USER.md` | Reusable user-profile template. Fill personal details only in a private local workspace. |
+| `TOOLS.md` | Reusable local-tooling template. Real hostnames, device names, accounts, and endpoints belong in the private local copy. |
 | `HEARTBEAT.md` | Default heartbeat behavior and proactive-work checklist. |
 | `BOOTSTRAP.md` | Optional first-run bootstrap script. In a live workspace, it can be deleted after initialization. |
 | `skills/` | Workspace-specific skills for academic reading, literature review, English learning, CLI tutoring, and review. |
