@@ -4,6 +4,21 @@ KnowieClaw is an OpenClaw workspace for academic reading, literature-review prep
 
 KnowieClaw 是一套面向 OpenClaw 的个人技能配置：它把文献检索、文献导入、单篇论文深读、多文献比较、洋葱新闻英语精读、科研软件命令行教学和草稿把关拆成独立 skills，方便按任务组合使用。
 
+## One paragraph, two tasks · 同一段话，两种读法
+
+Try this fictional research note with the reading and review skills.
+
+> A student timed one cold start at 620 ms. After enabling caching, the student timed one warm start at 140 ms and attributed the entire difference to caching.
+
+| Task | Example of what to look for |
+|---|---|
+| `paper-deep-parse` | Record both measurements and the change in starting conditions. |
+| `tianjin-daye` | Ask for repeated cold and warm runs with caching both enabled and disabled. |
+
+同一段虚构记录，精读时先找出 620 ms 和 140 ms 分别测了什么。评审时再追问，缓存和冷热启动同时变了，怎样才能区分各自的影响？
+
+These are illustrative reading targets. Outputs depend on the model and its setup. Use synthetic notes to try the templates before supplying any unpublished material.
+
 ## What Is Inside
 
 At the workspace root, the OpenClaw runtime files define the agent's operating rules, voice, first-run bootstrap, heartbeat policy, user template, and local tool-note template:
