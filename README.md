@@ -1,5 +1,9 @@
 # KnowieClaw
 
+> **许可证变更 · MITNC-1.0**　从本版起，指定技能入口和工作流文档中的自有内容由 Apache-2.0 调整为 MITNC-1.0。本次变更不含OpenClaw 模板及其上游部分、示例、引用、外部工具和未列材料。 [许可全文](LICENSES/LicenseRef-MITNC-1.0.txt) · [范围清单](LICENSE_SCOPE.md)
+>
+> **Licence change · MITNC-1.0**  This release changes the licence from Apache-2.0 to MITNC-1.0 for original contributions to the listed skill entry points and workflow documents. This change excludes OpenClaw templates and upstream portions, examples, quotes, external tools and unlisted files. [Licence](LICENSES/LicenseRef-MITNC-1.0.txt) · [Scope](LICENSE_SCOPE.md)
+
 KnowieClaw is an OpenClaw workspace for academic reading, literature-review preparation, English learning from satirical news, and command-line tutoring for research software.
 
 KnowieClaw 是一套面向 OpenClaw 的个人技能配置：它把文献检索、文献导入、单篇论文深读、多文献比较、洋葱新闻英语精读、科研软件命令行教学和草稿把关拆成独立 skills，方便按任务组合使用。
@@ -108,6 +112,6 @@ The maintainer has limited time and uses AI tools for maintenance and occasional
 
 ## License
 
-Unless otherwise stated, the content authored for this repository is released under the Apache License 2.0.
+See [LICENSE_SCOPE.md](LICENSE_SCOPE.md) for the listed MITNC-1.0 materials, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for OpenClaw. Unlisted original content previously offered under Apache-2.0 stays under that licence.
 
 Third-party services, papers, course templates, vendor files, and installed skills keep their original licenses and should not be copied into this repository without review.
