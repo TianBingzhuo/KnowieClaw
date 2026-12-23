@@ -100,6 +100,12 @@ Credentials for OCR, cloud APIs, or other services belong in environment variabl
 
 See `docs/openclaw-workspace.md` for the role of each workspace file and the recommended local/private split.
 
+## Maintenance and contributions · 维护与贡献
+
+The maintainer has limited time and uses AI tools for maintenance and occasional refactoring. Bug reports, fixes, tests, documentation and other useful improvements are welcome through issues and pull requests. The maintainer aims to review contributions and prioritize changes that fit the project and are easy to verify. Use fictional examples to show how a skill should behave. Keep local memory, raw sessions, unpublished papers, credentials and material you cannot share out of submissions. There is no fixed review or release schedule, and not every pull request can be merged.
+
+维护者时间有限，会借助 AI 工具按需维护和重构。欢迎通过 Issue 反馈问题，也欢迎提交修复、测试、文档等改进 PR。维护者会尽量审阅，优先合并符合项目方向、便于验证的改进。请用虚构示例说明技能的预期行为。不要提交本地记忆、原始会话、未公开论文、凭据或无权分享的材料。回复和发布没有固定时间，也无法保证每个 PR 都会合并。
+
 ## License
 
 Unless otherwise stated, the content authored for this repository is released under the Apache License 2.0.
